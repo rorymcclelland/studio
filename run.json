@@ -1,0 +1,11 @@
+{
+  "source": "ci",
+  "runId": "52969012449",
+  "runAttempt": "1",
+  "runUrl": "https://github.com/rorymcclelland/studio/actions/runs/52969012449",
+  "repository": "rorymcclelland/studio",
+  "commit": "df3ef0d2ba841dd95937e8d33e43de47639dbf29",
+  "branch": "readme-provenance",
+  "date": "2026-12-31T13:39:52.360Z",
+  "checksJob": "success"
+}
